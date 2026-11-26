@@ -2,6 +2,12 @@
 
 A chatbot that can answer questions about YouTube video content by extracting transcripts, creating embeddings, and using retrieval-augmented generation (RAG) with open-source language models.
 
+## Portfolio summary
+
+This notebook project builds a question-answering workflow over video transcripts: extract transcript text, split it into chunks, embed and retrieve relevant passages, and pass retrieved context to a language model. It demonstrates document ingestion, semantic search, prompt composition, and the practical limitations of transcript-grounded answers.
+
+**Good fit for reviewing:** applied NLP, retrieval-augmented generation, LangChain workflows, and source-grounded question answering. The repository does not claim a measured answer-quality score.
+
 ## Features
 
 - **YouTube Transcript Extraction**: Automatically fetch transcripts from YouTube videos
